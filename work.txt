@@ -1,0 +1,31 @@
+<h2>HTML Forms</h2>
+<form action = "/action_page.php">
+<label for="fname">First name:</label>
+<input type="text" id="fname" name="fname" value="Anbarasi"><br></br>
+<label for="lname">Last name:</label>
+<input type="text" id="lname" name="lname" value="G"><br></br>
+<label for="pword">Password:</label>
+<input type="text&number" id="pword" name="pword" value="Anbu@2008"><br></br>
+<label for="cpword">Confirm Password:</label>
+<input type="text&number" id="cpword" name="cpword" value="Anbu@2008"><br></br>
+<label for="email">Email id:</label>
+<input type="text&number" id="email" name="email" value="rgaja7172@gamil.com"><br></br>
+<label for="gender">Gender:</label>
+<input type="radio" id="M" name="M" value="M">
+<label for="M">Male</label>
+<input type="radio" id="F" name="F" value="F" checked>
+<label for="F">Female</label><br>
+<p>Which two wheeler in your home:</p>
+<input type="checkbox" id="Vehicle 1" name="Vehicle 1" value="Bicycle">
+<label for="Vehicle 1">I have a Bicycle</label><br></br>
+<input type="checkbox" id="Vehicle 2" name="vehicle 2" value="Bike" checked>
+<label for="Vehicle 2">I have a Bike</label><br></br>
+<input type="checkbox" id="Vehicel 3" name="Vehicle 3" value="Scooty">
+<label for="Vehicle 3">I have a Scooty</label><br></br>
+<label for="address">Address:<value="address"><br></br>
+<textarea id="address" name="address" rows="5" cols="30">
+3/12A,Weststreet,
+Valayapatti,Namakkal,
+Tamil Nadu-637020
+</textarea><br></br>
+<input type="submit" value="submit">
